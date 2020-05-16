@@ -1,18 +1,3 @@
-<!DOCTYPE html>
-<html>
-<head>
-<title>Gelatine</title>
-
-<!-- Custom CSS -->
-<link rel="stylesheet" href="https://tobiasvogl.de/res/tobias.min.css">
-<link rel="shortcut icon" type="image/x-icon" href="https://tobiasvogl.de/favicon.ico">
-
-<!-- Support Emojis and more -->
-<meta charset="utf-8">
-
-</head>
-
-<xmp theme="https://tobiasvogl.de/res/tobias.min.css" style="display:none;">
 # AK Veggie informiert: Gelatine
 
 
@@ -95,10 +80,3 @@ Produkte, die Gelatine enthalten, können ganz einfach durch vegetarische oder v
 * [Video: DIE WAHRHEIT ÜBER GELATINE | Gummibären, Lakritz, Bier etc.](https://www.youtube.com/watch?v=CzSAUWfOuA8)
 
 
-
-
-</xmp>
-<script src="https://strapdownjs.com/v/0.2/strapdown.js"></script>
-</html>
-
-<!-- Source http://strapdownjs.com/ -->
